@@ -7,4 +7,4 @@ The oneboard-api repository is a [NestJS](https://nestjs.com/) application that 
 
 # Structure
 The application has been split into several modules in accordance with NestJS principles. Each module is dealt with in detail in its own page:
-- [Auth](auth)
+- [Auth](Auth-module)
